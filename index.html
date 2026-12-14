@@ -1,563 +1,432 @@
 <!doctype html>
-<html>
+<html lang="ca">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="./index.js"></script>
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=default"></script>
+    <title>Vedella ecològica de Trullàs · Carn de vedella ecològica a Calders (Moianès)</title>
+    <meta name="description"
+        content="Lots de carn de vedella ecològica de vaca Bruna del Pirineu, criada tot l'any a la pastura al Mas Trullàs, Calders (Moianès). De la pastura a la taula des de 1992.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.vedellaecologica.cat/">
+    <meta name="theme-color" content="#24301f">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Vedella ecològica de Trullàs">
+    <meta property="og:url" content="https://www.vedellaecologica.cat/">
+    <meta property="og:title" content="Vedella ecològica de Trullàs · De la pastura a la taula">
+    <meta property="og:description"
+        content="Lots de carn de vedella ecològica de vaca Bruna del Pirineu, criada a la pastura al Mas Trullàs, Calders (Moianès).">
+    <meta property="og:image" content="https://www.vedellaecologica.cat/img/web/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Filets de vedella ecològica sobre una post de fusta">
+    <meta property="og:locale" content="ca_ES">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vedella ecològica de Trullàs · De la pastura a la taula">
+    <meta name="twitter:description"
+        content="Lots de carn de vedella ecològica de vaca Bruna del Pirineu, criada a la pastura al Mas Trullàs, Calders (Moianès).">
+    <meta name="twitter:image" content="https://www.vedellaecologica.cat/img/web/og-image.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "@id": "https://www.vedellaecologica.cat/#negoci",
+        "name": "Vedella ecològica de Trullàs",
+        "description": "Explotació familiar de vedella ecològica de vaca Bruna del Pirineu, criada tot l'any a la pastura. Venda directa de lots de carn de proximitat.",
+        "url": "https://www.vedellaecologica.cat/",
+        "telephone": "+34698627859",
+        "email": "just@vedellaecologica.cat",
+        "image": "https://www.vedellaecologica.cat/img/web/og-image.jpg",
+        "logo": "https://www.vedellaecologica.cat/img/web/logo-trullas.jpg",
+        "foundingDate": "1992",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Mas Trullàs",
+            "addressLocality": "Calders",
+            "postalCode": "08275",
+            "addressRegion": "Barcelona",
+            "addressCountry": "ES"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 41.795073,
+            "longitude": 2.005011
+        },
+        "areaServed": ["Moianès", "Bages", "Catalunya"],
+        "knowsAbout": ["Vedella ecològica", "Vaca Bruna del Pirineu", "Ramaderia ecològica", "Sistema agrosilvopastoral"],
+        "sameAs": ["https://www.instagram.com/vedellaecologica.cat/"]
+    }
+    </script>
+
     <link rel="apple-touch-icon" sizes="180x180" href="./img/favicon_io/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="./img/favicon_io/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./img/favicon_io/favicon-16x16.png">
     <link rel="manifest" href="./img/favicon_io/site.webmanifest">
-    <title>Vedella eco de Trullàs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="preload" as="image" href="./img/web/hero-carn.jpg">
+    <link rel="stylesheet" href="./styles.css">
+    <script>document.documentElement.classList.add("js")</script>
+    <script src="./index.js" defer></script>
 </head>
 
 <body>
-    <section id='header' class="bg-cover" style="
-    height: auto;
-    background-image: url('./img/index_carn-min.jpg');
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-position: center center;    
-    ">
+    <a class="skip-link" href="#quisom">Salta al contingut</a>
 
-        <nav class="hidden md:block px-4   transition duration-500 sticky top-0 z-50 bg-[#333] md:bg-transparent"
-            id="nav">
-            <div class="flex  items-center content-center py-10 ">
-                <a href="#inici" class="flex place-content-center w-full md:w-auto ">
-                    <img id='image'
-                        src="https://lirp.cdn-website.com/f65a9c13/dms3rep/multi/opt/logo+vaca+blanc-9702295d-124w.png"
-                        class="h-20 w-16 md:h-32 md:w-28 md:ml-28 md:-mr-20 stroke-2 transition duration-500 hover:scale-110" />
-                </a>
-                <div class="mx-auto hidden md:flex ">
-                    <ul class="flex  gap-x-10 justify-center font-medium ">
-                        <li class="invisible lg:visible transition duration-200 hover:scale-110 ">
-                            <a href="#quisom"
-                                class=" change-color py-2 pr-4 pl-3 text-white hover:border-b hover:border-[#c1cc5d] hover:text-[#c1cc5d]  ">QUI
-                                SOM ?</a>
+    <!-- ===== Navegació ===== -->
+    <header class="nav" id="nav">
+        <div class="nav__inner container">
+            <a href="#inici" class="nav__brand" aria-label="Vedella ecològica de Trullàs, inici">
+                <img src="./img/web/logo-trullas.jpg" alt="" width="150" height="150">
+                <span>Vedella ecològica<br>de Trullàs</span>
+            </a>
+
+            <nav aria-label="Principal">
+                <ul class="nav__links" id="nav-links">
+                    <li><a href="#quisom">Qui som</a></li>
+                    <li><a href="#historia">Història</a></li>
+                    <li><a href="#impacte">Impacte</a></li>
+                    <li><a href="#lots">Lots</a></li>
+                    <li><a href="#contacte" class="btn btn--small">Contacte</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links"
+                aria-label="Obre el menú">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="inici">
+        <div class="hero__media" aria-hidden="true"></div>
+        <div class="hero__content container">
+            <p class="eyebrow eyebrow--light">Mas Trullàs · Calders (Moianès) · Des de 1992</p>
+            <h1 class="hero__title">Vedella ecològica <em>de Trullàs</em></h1>
+            <p class="hero__lead">Vaques Brunes del Pirineu que viuen tot l'any a la pastura. Carn de qualitat,
+                de proximitat i sense cap químic.</p>
+            <div class="hero__actions">
+                <a href="#contacte" class="btn">Encarrega un lot</a>
+                <a href="#quisom" class="btn btn--ghost">Coneix-nos</a>
+            </div>
+        </div>
+        <a href="#quisom" class="hero__scroll" aria-label="Baixa">
+            <span></span>
+        </a>
+    </section>
+
+    <main>
+        <!-- ===== Qui som ===== -->
+        <section class="section" id="quisom">
+            <div class="container split">
+                <div class="split__text reveal">
+                    <p class="eyebrow">Qui som</p>
+                    <h2 class="title">De la pastura <em>a la taula</em></h2>
+                    <p class="lead">Així de senzill. Les nostres vaques estan tot l'any a la pastura, alimentant-se de
+                        farratges i cereals conreats sense utilitzar cap adob químic ni fertilitzants.</p>
+                    <p>Som partidaris de potenciar el sistema immunitari de l'animal com a millor eina per la seva
+                        salut. Produïm una carn de qualitat i busquem un comerç de proximitat.</p>
+                </div>
+                <figure class="split__media reveal">
+                    <img src="./img/web/vaca-bruna.jpg" alt="Vaca Bruna amb banyes pasturant entre roselles"
+                        width="390" height="519" loading="lazy">
+                    <figcaption>Vaca Bruna del Pirineu</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- ===== Xifres ===== -->
+        <section class="stats" aria-label="Xifres">
+            <div class="container stats__grid">
+                <div class="stat reveal">
+                    <span class="stat__num">1992</span>
+                    <span class="stat__label">any en què vam començar el ramat</span>
+                </div>
+                <div class="stat reveal">
+                    <span class="stat__num">365</span>
+                    <span class="stat__label">dies l'any a la pastura</span>
+                </div>
+                <div class="stat reveal">
+                    <span class="stat__num">0</span>
+                    <span class="stat__label">adobs químics ni fertilitzants</span>
+                </div>
+                <div class="stat reveal">
+                    <span class="stat__num">100%</span>
+                    <span class="stat__label">aliment conreat per nosaltres</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Història ===== -->
+        <section class="section section--alt" id="historia">
+            <div class="container split split--reverse">
+                <figure class="split__media split__media--wide reveal">
+                    <img src="./img/web/just-vedell.jpg" alt="En Just acariciant un vedell nounat al costat de la seva mare"
+                        width="565" height="438" loading="lazy">
+                </figure>
+                <div class="split__text reveal">
+                    <p class="eyebrow">La nostra història</p>
+                    <h2 class="title">Veterinaris apassionats pels <em>animals i els boscos</em></h2>
+                    <p>Vàrem començar el ramat de vaques l'any 1992, i la nostra obsessió ha estat sempre integrar tot
+                        el sistema agrosilvopastoral aconseguint la màxima sostenibilitat productiva amb el mínim
+                        impacte sobre el medi ambient.</p>
+                    <p>Estem en una zona on cada estiu els nostres boscos pateixen la pressió del risc d'incendis
+                        forestals; amb les pastures del sotabosc aconseguim reduir en gran mesura aquest risc.</p>
+                    <p>Vàrem triar la vaca Bruna perquè és una raça rústica adaptada al nostre territori. En ser
+                        originària d'una raça d'aptitud mixta (carn-llet), ens permet maximitzar el temps
+                        d'alletament dels vedells i minimitzar la fase d'engreix.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Impacte ===== -->
+        <section class="impact" id="impacte">
+            <div class="impact__bg" aria-hidden="true"></div>
+            <div class="container">
+                <header class="section-head reveal">
+                    <p class="eyebrow eyebrow--light">Sostenibilitat</p>
+                    <h2 class="title title--light">El nostre impacte <em>al planeta</em></h2>
+                </header>
+
+                <div class="cards">
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2 6 11h3l-4 6h5v5h4v-5h5l-4-6h3z" />
+                        </svg>
+                        <h3>Reduir la càrrega forestal</h3>
+                        <p>Mitjançant la pastura del sotabosc es redueix la càrrega de biomassa i es fa una gestió
+                            natural del bosc, disminuint el risc d'incendis.</p>
+                    </article>
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 8c0-2 1-3 3-3M20 8c0-2-1-3-3-3M6 8h12l-1 5a5 5 0 0 1-10 0z" />
+                            <path d="M10 17v1.5M14 17v1.5M9.5 11h.01M14.5 11h.01" />
+                        </svg>
+                        <h3>Raça autòctona i rústica</h3>
+                        <p>Mantenim la vaca Bruna del Pirineu, una raça altament integrada a l'agroecosistema.</p>
+                    </article>
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z" />
+                        </svg>
+                        <h3>Qualitat del producte</h3>
+                        <p>L'alimentació natural dels vedells permet obtenir una carn amb més vitamines i propietats
+                            antioxidants.</p>
+                    </article>
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M5 21c0-9 5-14 15-16-1 10-6 15-15 16zM5 21l7-7" />
+                        </svg>
+                        <h3>Aliments sense químics</h3>
+                        <p>Totes les exigències de l'agricultura ecològica beneficien la salut del consumidor.</p>
+                    </article>
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" />
+                        </svg>
+                        <h3>Benestar animal</h3>
+                        <p>Potenciem el sistema immunitari natural dels animals amb una bona alimentació i bones
+                            condicions de vida.</p>
+                    </article>
+                    <article class="card reveal">
+                        <svg class="card__icon" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4" />
+                        </svg>
+                        <h3>Tanquem el cercle</h3>
+                        <p>Des de l'ordi fins als naps, tots els productes que utilitzem són conreats per nosaltres.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Lots ===== -->
+        <section class="section" id="lots">
+            <div class="container lots">
+                <figure class="lots__media reveal">
+                    <img src="./img/web/carn.jpg" alt="Filets de vedella sobre una post de fusta amb romaní"
+                        width="1600" height="1067" loading="lazy">
+                </figure>
+                <div class="lots__text reveal">
+                    <p class="eyebrow">La nostra carn</p>
+                    <h2 class="title">Lots de vedella <em>directes del mas</em></h2>
+                    <p>Preparem lots de carn de vedella ecològica perquè arribi a casa teva amb
+                        tota la qualitat de la pastura. Sense intermediaris: del productor al consumidor.</p>
+                    <ol class="steps">
+                        <li>
+                            <span class="steps__n">01</span>
+                            <div>
+                                <h3>Ens escrius</h3>
+                                <p>Per WhatsApp, telèfon o amb el formulari.</p>
+                            </div>
                         </li>
-                        <li class="transition duration-200 hover:scale-110">
-                            <a href="#historia"
-                                class="change-color py-2 pr-4 pl-3 text-white hover:border-b hover:border-[#c1cc5d] hover:text-[#c1cc5d]">HISTÒRIA</a>
+                        <li>
+                            <span class="steps__n">02</span>
+                            <div>
+                                <h3>Preparem el lot</h3>
+                                <p>T'informem de la propera data i del contingut.</p>
+                            </div>
                         </li>
-                        <li class="transition duration-200 hover:scale-110">
-                            <a href="#impacte"
-                                class="change-color py-2 pr-4 pl-3 text-white hover:border-b hover:border-[#c1cc5d] hover:text-[#c1cc5d]">IMPACTE</a>
+                        <li>
+                            <span class="steps__n">03</span>
+                            <div>
+                                <h3>A la teva taula</h3>
+                                <p>Acordem l'entrega i gaudeix d'una carn de proximitat.</p>
+                            </div>
                         </li>
-                        <!-- <li class="transition duration-200 hover:scale-110">
-                            <a href="#puntsdevenda"
-                                class="change-color py-2 pr-4 pl-3 text-white hover:border-b hover:border-[#c1cc5d] hover:text-[#c1cc5d]">PUNTS
-                                DE VENDA</a>
-                        </li> -->
-                        <li class="transition duration-200 hover:scale-110">
-                            <a href="#contacte"
-                                class="change-color py-2 pr-4 pl-3 text-white hover:border-b hover:border-[#c1cc5d] hover:text-[#c1cc5d]">CONTACTE</a>
+                    </ol>
+                    <a href="https://wa.me/34698627859?text=Hola!%20M'agradaria%20informaci%C3%B3%20sobre%20els%20lots%20de%20vedella."
+                        class="btn btn--wa" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M17.4 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.5-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8zm8.4-18.3A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5A11.9 11.9 0 0 0 20.4 3.5z" />
+                        </svg>
+                        Demana informació per WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Galeria ===== -->
+        <section class="gallery" aria-label="Galeria">
+            <figure class="gallery__item gallery__item--tall reveal">
+                <img src="./img/web/pastura.jpg" alt="Vaques pasturant en un prat verd amb arbres" loading="lazy"
+                    width="1050" height="1400">
+            </figure>
+            <figure class="gallery__item reveal">
+                <img src="./img/web/hero-carn.jpg" alt="Peces de vedella sobre una post de fusta" loading="lazy"
+                    width="2000" height="1333">
+            </figure>
+            <figure class="gallery__item gallery__item--tall reveal">
+                <img src="./img/web/prat.jpg" alt="Sortida del sol sobre el prat del Mas Trullàs" loading="lazy"
+                    width="640" height="853">
+            </figure>
+            <a class="gallery__ig reveal" href="https://www.instagram.com/vedellaecologica.cat/" target="_blank"
+                rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                    <circle cx="12" cy="12" r="4" />
+                    <circle cx="17.5" cy="6.5" r=".6" />
+                </svg>
+                <span>Segueix el dia a dia del ramat</span>
+                <strong>@vedellaecologica.cat</strong>
+            </a>
+        </section>
+
+        <!-- ===== Contacte ===== -->
+        <section class="section section--alt" id="contacte">
+            <div class="container contact">
+                <div class="contact__info reveal">
+                    <p class="eyebrow">Contacte</p>
+                    <h2 class="title">Parlem-ne</h2>
+                    <p class="lead">Vols saber més dels nostres productes o tens ganes de fer-nos una visita?
+                        Envia'ns un missatge i et respondrem ben aviat.</p>
+
+                    <ul class="contact__list">
+                        <li>
+                            <span class="contact__icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path
+                                        d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" />
+                                </svg>
+                            </span>
+                            <div><small>Telèfon i WhatsApp</small><a href="tel:+34698627859">+34 698 627 859</a></div>
+                        </li>
+                        <li>
+                            <span class="contact__icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                                    <path d="m3 7 9 6 9-6" />
+                                </svg>
+                            </span>
+                            <div><small>Correu</small><a
+                                    href="mailto:just@vedellaecologica.cat">just@vedellaecologica.cat</a></div>
+                        </li>
+                        <li>
+                            <span class="contact__icon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                    <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z" />
+                                    <circle cx="12" cy="9.5" r="2.5" />
+                                </svg>
+                            </span>
+                            <div><small>On som</small><span>Mas Trullàs · 08275 Calders (Moianès)</span></div>
                         </li>
                     </ul>
                 </div>
-                <div class="flex flex-row gap-x-5 mr-10">
-                    <a href="tel:+34622322492">
-                        <svg class="h-6 w-6  hover:stroke-[#c1cc5d] transition duration-200 hover:scale-110"
-                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24">
-                            <path fill="#FFF" fill-rule="evenodd"
-                                d="M17.415 14.382c-.298-.149-1.759-.867-2.031-.967c-.272-.099-.47-.148-.669.15c-.198.296-.767.966-.94 1.164c-.174.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.019-.458.13-.606c.134-.133.297-.347.446-.52c.149-.174.198-.298.297-.497c.1-.198.05-.371-.025-.52c-.074-.149-.668-1.612-.916-2.207c-.241-.579-.486-.5-.668-.51c-.174-.008-.372-.01-.57-.01c-.198 0-.52.074-.792.372c-.273.297-1.04 1.016-1.04 2.479c0 1.462 1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487c.71.306 1.263.489 1.694.625c.712.227 1.36.195 1.872.118c.57-.085 1.758-.719 2.006-1.413c.247-.694.247-1.289.173-1.413c-.074-.124-.272-.198-.57-.347Zm-5.422 7.403h-.004a9.87 9.87 0 0 1-5.032-1.378l-.36-.214l-3.742.982l.999-3.648l-.235-.374a9.861 9.861 0 0 1-1.511-5.26c.002-5.45 4.436-9.884 9.889-9.884c2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.002 5.45-4.436 9.885-9.884 9.885Zm8.412-18.297A11.815 11.815 0 0 0 11.992 0C5.438 0 .102 5.335.1 11.892a11.864 11.864 0 0 0 1.587 5.945L0 24l6.304-1.654a11.881 11.881 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.892-11.893a11.821 11.821 0 0 0-3.48-8.413"
-                                clip-rule="evenodd" />
-                        </svg>
-                    </a>
-                    <a href="https://www.instagram.com/vedellaecologica.cat/">
-                        <svg class="h-6 w-6  hover:stroke-[#c1cc5d] transition duration-200 hover:scale-110"
-                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24">
-                            <path fill="#FFF" fill-rule="evenodd"
-                                d="M7.465 1.066C8.638 1.012 9.012 1 12 1c2.988 0 3.362.013 4.534.066c1.172.053 1.972.24 2.672.511c.733.277 1.398.71 1.948 1.27c.56.549.992 1.213 1.268 1.947c.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12c0 2.988-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949c-.55.56-1.215.992-1.948 1.268c-.7.272-1.5.458-2.67.512c-1.174.054-1.548.066-4.536.066c-2.988 0-3.362-.013-4.535-.066c-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268a5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12c0-2.988.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948a5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511Zm8.98 1.98c-1.16-.053-1.508-.064-4.445-.064c-2.937 0-3.285.011-4.445.064c-1.073.049-1.655.228-2.043.379c-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043c-.053 1.16-.064 1.508-.064 4.445c0 2.937.011 3.285.064 4.445c.049 1.073.228 1.655.379 2.043c.176.477.457.91.822 1.265c.355.365.788.646 1.265.822c.388.151.97.33 2.043.379c1.16.053 1.507.064 4.445.064c2.938 0 3.285-.011 4.445-.064c1.073-.049 1.655-.228 2.043-.379c.513-.2.88-.437 1.265-.822c.365-.355.646-.788.822-1.265c.151-.388.33-.97.379-2.043c.053-1.16.064-1.508.064-4.445c0-2.937-.011-3.285-.064-4.445c-.049-1.073-.228-1.655-.379-2.043c-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379Zm-5.85 12.345a3.669 3.669 0 0 0 4-5.986a3.67 3.67 0 1 0-4 5.986ZM8.002 8.002a5.654 5.654 0 1 1 7.996 7.996a5.654 5.654 0 0 1-7.996-7.996Zm10.906-.814a1.337 1.337 0 1 0-1.89-1.89a1.337 1.337 0 0 0 1.89 1.89Z"
-                                clip-rule="evenodd" />
-                        </svg>
-                    </a>
-                    <a href="mailto:just@vedellaecologica.cat">
-                        <svg class="h-6 w-6  hover:stroke-[#c1cc5d] transition duration-200 hover:scale-110"
-                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet" viewBox="0 0 36 36">
-                            <path fill="#FFF"
-                                d="M32 6H4a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h28a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Zm-1.54 22H5.66l7-7.24l-1.44-1.39L4 26.84V9.52l12.43 12.37a2 2 0 0 0 2.82 0L32 9.21v17.5l-7.36-7.36l-1.41 1.41ZM5.31 8h25.07L17.84 20.47Z"
-                                class="clr-i-outline clr-i-outline-path-1" />
-                            <path fill="none" d="M0 0h36v36H0z" />
-                        </svg>
-                    </a>
-                </div>
-            </div>
-        </nav>
-        <h1 id="inici" class="text-white text-center  font-normal  py-20 tracking-wide w-8/12 mx-auto"
-            style="font-size:65px; font-family: Source Sans Pro;">Vedella
-            ecològica de
-            Trullàs</h1>
-        <img style=" bottom:0;" class="diagonal"
-            src="https://lirp.cdn-website.com/md/dmtmpl/75b84aeb-8702-4d74-b3b6-9dc85c76a9e6/dms3rep/multi/opt/white_diagonale_1-2304w.png"
-            alt="" srcset="">
-    </section>
-    <main class="">
-        <section id='quisom' class="pt-20  ">
-            <div class="lg:flex lg:gap-x-36  w-8/12 mx-auto">
-                <div>
-                    <h2 class="py-10 font-normal text-5xl text-[#c1cc5d] tracking-wide"
-                        style="font-family: Old Standard TT;">DE LA PASTURA A LA TAULA</h2>
 
-                    <p class="text-center md:text-left text-base leading-8  font-light break-words  text-gray-700"
-                        style="font-family: Roboto;">
-                        Així
-                        de senzill. Les nostres vaques estan tot
-                        l'any a la
-                        pastura,
-                        alimentant-se
-                        de farratges i
-                        cereals conreats sense utilitzar cap adob químic ni fertilitzants.
-                        <br>
-                        <br>
-                        Som partidaris de potenciar el sistema immunitari de l'animal com a millor eina per la seva
-                        salut.
-                        <br>
-                        <br>
-                        Produïm una carn de qualitat i busquem un comerç de proximitat.
-                    </p>
-                </div>
-                <div class="mx-auto flex place-content-center py-10">
-                    <img style="border-radius: 25%"
-                        src="https://lirp.cdn-website.com/f65a9c13/dms3rep/multi/opt/IMG-20200602-135910-Original-393w.jpg">
-                </div>
-            </div>
-
-        </section>
-        <section id='historia' class="pt-20  ">
-            <div class="lg:flex lg:gap-x-36 w-8/12 mx-auto text-center">
-                <div class="hidden lg:block lg:w-6/12 ">
-                    <img style="border-radius: 25%" class="h-full w-full"
-                        src="https://lirp.cdn-website.com/f65a9c13/dms3rep/multi/opt/just+i+vedell-698w.png" alt="">
-                </div>
-                <div class="w-full lg:w-6/12">
-                    <h2 class="py-10 font-normal text-5xl  text-[#c1cc5d] tracking-wide"
-                        style="font-family: Old Standard TT;">LA NOSTRA HISTÒRIA</h2>
-
-                    <p class="text-base leading-6  font-light break-words  text-gray-700" style="font-family: Roboto; ">
-                        Som veterinaris apassionats pels
-                        animals i els boscos. Vàrem començar el ramat de vaques l'any 1992, i la nostra obsessió ha
-                        estat
-                        sempre integrar tot el sistema agrosilvopastural aconseguint la màxima sostenibilitat productiva
-                        amb
-                        el mínim impacte sobre el medi ambient.
-                        <br>
-                        <br>
-
-                        Estem en una zona on cada estiu els nostres boscos pateixen la pressió del risc d'incendis
-                        forestals; amb les pastures del sotabosc aconseguim reduir en gran mesura aquest risc.
-                        <br>
-                        <br>
-
-                        Vàrem triar la vaca Bruna ja que és una raça rústica adaptada al nostra territori i al procés
-                        productiu, ja que al ser originària d'una raça d'aptitud mixta (carn-llet), ens permet
-                        maximitzar el
-                        temps d'alletament dels vedells i minimitzar la fase d'engreix.
-                    </p>
-                </div>
-                <div class="py-10  lg:hidden ">
-                    <img style="border-radius: 25%;" class="h-full w-full"
-                        src="https://lirp.cdn-website.com/f65a9c13/dms3rep/multi/opt/just+i+vedell-698w.png" alt="">
-                </div>
-            </div>
-
-        </section>
-
-        <section id='impacte' class="mt-20" style="
-        text-align: center;
-        background-image: url('./img/foto_impacte.jpg');
-        background-repeat: no-repeat;
-        background-position: 50% 50%;
-        background-size:cover;
-        ">
-
-            <div class="flex flex-col md:flex-row w-8/12 mx-auto py-20">
-                <h2 style="font-family: Playfair Display; font-size: 55px; "
-                    class="text-white text-center py-10 md:py-0 md:text-right  w-8/12 md:w-4/12 lg:w-1/6 mx-auto">El
-                    nostre
-                    impacte al planeta</h2>
-                <div class="w-5/6 flex flex-col ml-10  gap-y-10">
-                    <div class="grid grid-cols-1 lg:grid-cols-3 divide-y-2 lg:divide-y-0 gap-4 p-10 text-white "
-                        style="background-color:rgba(194,182,184, 0.9);">
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6">REDUIR LA CÀRREGA
-                                FORESTAL</h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal">
-                                Mitjançant la pastura
-                                del sotabosc es redueix la càrrega de biomassa i es realitza una gestió natural del
-                                bosc,
-                                disminuint el risc d'incendis.</p>
-                        </div>
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6 mt-4 lg:mt-0">RAÇA
-                                AUTÒCTONA I <br>
-                                RÚSTICA
-                            </h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal">
-                                Mantenim la vaca Bruna del Pirineu, ja que estan altament integrades a l'agroecosistema.
-                            </p>
-                        </div>
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6 mt-4 lg:mt-0">QUALITAT
-                                DEL PRODUCTE
-                                FINAL</h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal">
-                                L'alimentació
-                                natural dels vedells permet obtenir una carn amb més vitamines i propietats
-                                antioxidants.
-                            </p>
-                        </div>
+                <form class="form reveal" id="my-form" action="https://formspree.io/f/moqbvnnk" method="POST">
+                    <div class="form__row">
+                        <label class="field">
+                            <span>Nom</span>
+                            <input type="text" name="nom" autocomplete="name" required>
+                        </label>
+                        <label class="field">
+                            <span>Telèfon</span>
+                            <input type="tel" name="telefon" autocomplete="tel" required>
+                        </label>
                     </div>
-                    <div class="grid grid-cols-1 lg:grid-cols-3 divide-y-2 lg:divide-y-0 gap-4 p-10 text-white "
-                        style="background-color:rgba(194,182,184, 0.9);">
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6">ALIMENTS SENSE
-                                QUÍMICS
-                            </h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal leading-normal">
-                                Totes les exigències de l'agricultura ecològica beneficien a la salut del consumidor.
-                            </p>
-                        </div>
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6 mt-4 lg:mt-0 ">
-                                BENESTAR ANIMAL</h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal">
-                                Es potencia el
-                                sistema immunitari natural dels animals mitjançant una bona alimentació i condicions de
-                                vida. </p>
-                        </div>
-                        <div class=" ">
-                            <h3 style="font-family: Roboto;" class="font-bold text-base leading-6 mt-4 lg:mt-0">TANQUEM
-                                EL CERCLE
-                            </h3>
-                            <p style="font-family: Roboto Mono;"
-                                class="hidden lg:block font-normal text-md text-left mt-5 leading-normal">
-                                Des de l'ordi
-                                fins als naps, tots els productes que utilitzem són conreats per nosaltres. </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id='generic_info' class="my-32" style="
-        background-image: url('./img/carn_4-min.jpg');
-        background-repeat: no-repeat;
-        background-position: 50% 50%;
-        background-size:cover">
-            <div class="flex justify-around text-white py-10">
-                <div style="justify-content: center;
-  align-items: center;" class="flex flex-col gap-y-4 transition duration-200 hover:scale-110">
-                    <svg class="h-16 w-16 " viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" xml:space="preserve">
-                        <path style="fill:none" d="M0 0h64v64H0z" />
-                        <path
-                            d="M54.257 49.395a3.117 3.117 0 0 1-1.546.41h-5.217c-.945 0-1.838.429-2.429 1.165l-.723.901a3.112 3.112 0 0 1-2.428 1.165H22.086a3.112 3.112 0 0 1-2.428-1.165l-.723-.901a3.115 3.115 0 0 0-2.429-1.165h-5.217a3.117 3.117 0 0 1-1.546-.41L4 46.112h56l-5.743 3.283z"
-                            style="fill:none;stroke:#FFFF;stroke-width:2px" />
-                        <path d="M57 46.051c0 .081-50 .081-50 0 0-13.798 11.202-25 25-25s25 11.202 25 25z"
-                            style="fill:none;stroke:#FFFF;stroke-width:2px" />
-                        <path
-                            d="M13 46.066c0-3.34.864-6.48 2.38-9.209M20.294 31.104a19.018 19.018 0 0 1 3.97-2.395M32 20.869v-4M37 16.869H27M10.704 18.869s1.226-2.87-.334-6.214M53.296 18.869s-1.226-2.87.334-6.214M20.285 12.655s1.227-2.871-.334-6.215M43.715 12.655s-1.227-2.871.334-6.215"
-                            style="fill:none;stroke:#FFFF;stroke-width:2px" />
-                    </svg>
-                    <path style="fill:none" d="M0 0h64v64H0z" />
-                    <h3 class="text-2xl hidden lg:block " style="font-family: Old Stabdard TT;">DEL PLAT A LA TAULA</h3>
-                </div>
-
-                <div style="justify-content: center;
-  align-items: center;" class="flex flex-col gap-y-4 transition duration-200 hover:scale-110">
-                    <svg class="h-16 w-16  stroke-white fill-white" xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 48 48">
-                        <defs>
-                            <style>
-                                .cls-1 {
-                                    fill: #1e0f00
-                                }
-                            </style>
-                        </defs>
-                        <g id="Layer_2" data-name="Layer 2">
-                            <g id="_1" data-name="1">
-                                <path class="cls-1" d="M45 48H3a1 1 0 0 1-1-1V21h2v25h40V21h2v26a1 1 0 0 1-1 1z" />
-                                <path class="cls-1"
-                                    d="M0 46h48v2H0zM47 20H1a1 1 0 0 1-.95-.67 1 1 0 0 1 .33-1.12l23-18a1 1 0 0 1 1.24 0l23 18a1 1 0 0 1 .38 1.12 1 1 0 0 1-1 .67zM3.9 18h40.2L24 2.27z" />
-                                <path class="cls-1"
-                                    d="M42 14h-2V2h-4v8h-2V1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1zM20 41H10a1 1 0 0 1-1-1V26a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1zm-9-2h8V27h-8zM24 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm0-6a2 2 0 1 0 2 2 2 2 0 0 0-2-2z" />
-                                <path class="cls-1"
-                                    d="M8 39h14v2H8zM38 41H28a1 1 0 0 1-1-1V26a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1zm-9-2h8V27h-8z" />
-                                <path class="cls-1" d="M26 39h14v2H26zM10 30h10v2H10zM28 30h10v2H28zM33 0h10v2H33z" />
-                            </g>
-                        </g>
-                    </svg>
-                    <h3 class="text-2xl hidden lg:block" style="font-family: Old Stabdard TT;">DES DE 1994</h3>
-                </div>
-                <div style="justify-content: center;
-  align-items: center;" class="flex flex-col gap-y-4 transition duration-200 hover:scale-110">
-                    <svg class="h-16 w-16  stroke-white fill-white" data-name="Layer 3"
-                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-                        <path
-                            d="m16.951 89.082 46.272 23.74a1.469 1.469 0 0 0 .146.067 1.368 1.368 0 0 0 .126.058 1.3 1.3 0 0 0 1.009 0 1.373 1.373 0 0 0 .126-.058 1.467 1.467 0 0 0 .146-.067l46.272-23.74a1.439 1.439 0 0 0 .785-1.282h.006V40.2a1.43 1.43 0 0 0-.076-.442 1.434 1.434 0 0 0-.264-.478v-.006a1.442 1.442 0 0 0-.552-.409L87.852 27.011l-23.2-11.9a1.439 1.439 0 0 0-1.311 0l-23.2 11.9-23.082 11.847a1.446 1.446 0 0 0-.734.681 1.429 1.429 0 0 0-.152.544v.01c0 .034-.01.066-.01.1V87.8h.006a1.439 1.439 0 0 0 .782 1.282zm2.1-46.527 21.1 10.823 22.406 11.5v44.369l-43.5-22.319zm46.393 66.687V64.873l14.505-7.442v8.449a1.446 1.446 0 0 0 2.637.82l5.642-6.945 3.816 1.605a1.441 1.441 0 0 0 2-1.327h.006V50.2l14.9-7.643v44.366zm17.4-53.294 5.009-2.57 3.308-1.7v6.183l-2.747-1.151a1.441 1.441 0 0 0-1.74.391l-3.831 4.715zM64 18.01l22.541 11.565 20.7 10.62L93 47.5 49.756 25.318zM41.458 29.575l5.142-2.639 43.167 22.146-8.375 4.368-43.234-22.181zM35 32.887l43.24 22.184L64 62.379 41.458 50.814l-20.7-10.619z" />
-                    </svg>
-                    <h3 class="text-2xl hidden lg:block" style="font-family: Old Stabdard TT;">ELABORACIÓ DE LOTS</h3>
-                </div>
-
-            </div>
-        </section>
-        <!-- <section id="puntsdevenda">
-            <h2 class="text-center text-5xl text-[#c1cc5d]" style="font-family: Old Standard TT;">PUNTS DE VENDA</h2>
-            <div class="my-20" style="
-            background-image: url('./img/gespa.jpg');
-            background-repeat: no-repeat;
-            background-position: 50% 50%;
-            background-size:cover">
-
-
-                <div class="flex flex-col  lg:flex-row  justify-center  gap-x-10 mx-auto w-8/12 lg:w-5/6">
-                    <div class="flex flex-col w-full my-10 lg:w-4/12 lg:my-20 text-center py-5 transition duration-200 hover:scale-110"
-                        style="background-color:rgba(194,182,184, 0.9); justify-content: center;
-                    align-items: center;justify-content: center;
-                    align-items: center;">
-                        <svg class="w-16 h-16" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"
-                            xml:space="preserve"
-                            style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2">
-                            <path style="fill:none" d="M0 0h64v64H0z" />
-                            <path
-                                d="M34 34.747c0-.339.275-.614.614-.614h8.772c.339 0 .614.275.614.614V50H34V34.747zM55 34.991a.858.858 0 0 0-.857-.858h-6.352a.858.858 0 0 0-.858.858v6.285c0 .473.384.857.858.857h6.352a.857.857 0 0 0 .857-.857v-6.285zM44 40.356h2.933M44 36.444h2.933M51.2 37.333 50.133 38.4M50.769 13.394a4.5 4.5 0 0 0-4.137-2.727H17.368a4.5 4.5 0 0 0-4.137 2.727L8 25.6h48l-5.231-12.206zM17.067 25.6H9.6v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864c.743 0 1.456-.295 1.981-.821a2.799 2.799 0 0 0 .821-1.981V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M24.533 25.6h-7.466v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M32 25.6h-7.467v1.465c0 .743.295 1.456.821 1.981a2.799 2.799 0 0 0 1.981.821h1.864A2.8 2.8 0 0 0 32 27.065V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M39.467 25.6H32v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864c.743 0 1.456-.295 1.981-.821a2.799 2.799 0 0 0 .821-1.981V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M46.933 25.6h-7.466v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M54.4 25.6h-7.467v1.465c0 .743.295 1.456.821 1.981a2.799 2.799 0 0 0 1.981.821h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6zM51 29.867v4.266M51 45.769v2.408c0 .484-.194.947-.538 1.289a1.847 1.847 0 0 1-1.3.534H29.867M15 50.133h-1.162A1.838 1.838 0 0 1 12 48.295V29.867M14.4 54h11.733L24 41h-7.467L14.4 54zM19.2 46h2.133M19.2 49.067h2.133"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                        </svg>
-                        <h3 class="font-bold text-base underline mb-3" style="font-family: Montserrat;">L'HOSTAL</h3>
-                        <p class="leading-7">
-                            Carnisseria i queviures
-                            <br>
-                            Adreça: Plaça Major
-                            <br>
-                            08275 Calders
-                            <br>
-                            <br>
-                            <a class="hover:text-blue-800 hover:border-b hover:border-blue-800" href="tel:+931351012">93
-                                135 10 12</a>
-                        </p>
-
-                    </div>
-                    <div class="flex flex-col w-full my-10 lg:w-4/12 lg:my-20 text-center py-5 transition duration-200 hover:scale-110"
-                        style="background-color:rgba(194,182,184, 0.9); justify-content: center;
-                    align-items: center;">
-                        <svg class="w-16 h-16" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"
-                            xml:space="preserve"
-                            style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:2">
-                            <path style="fill:none" d="M0 0h64v64H0z" />
-                            <path
-                                d="M34 34.747c0-.339.275-.614.614-.614h8.772c.339 0 .614.275.614.614V50H34V34.747zM55 34.991a.858.858 0 0 0-.857-.858h-6.352a.858.858 0 0 0-.858.858v6.285c0 .473.384.857.858.857h6.352a.857.857 0 0 0 .857-.857v-6.285zM44 40.356h2.933M44 36.444h2.933M51.2 37.333 50.133 38.4M50.769 13.394a4.5 4.5 0 0 0-4.137-2.727H17.368a4.5 4.5 0 0 0-4.137 2.727L8 25.6h48l-5.231-12.206zM17.067 25.6H9.6v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864c.743 0 1.456-.295 1.981-.821a2.799 2.799 0 0 0 .821-1.981V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M24.533 25.6h-7.466v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M32 25.6h-7.467v1.465c0 .743.295 1.456.821 1.981a2.799 2.799 0 0 0 1.981.821h1.864A2.8 2.8 0 0 0 32 27.065V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M39.467 25.6H32v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864c.743 0 1.456-.295 1.981-.821a2.799 2.799 0 0 0 .821-1.981V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M46.933 25.6h-7.466v1.465a2.802 2.802 0 0 0 2.801 2.802h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6z"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                            <path
-                                d="M54.4 25.6h-7.467v1.465c0 .743.295 1.456.821 1.981a2.799 2.799 0 0 0 1.981.821h1.864a2.8 2.8 0 0 0 2.801-2.802V25.6zM51 29.867v4.266M51 45.769v2.408c0 .484-.194.947-.538 1.289a1.847 1.847 0 0 1-1.3.534H29.867M15 50.133h-1.162A1.838 1.838 0 0 1 12 48.295V29.867M14.4 54h11.733L24 41h-7.467L14.4 54zM19.2 46h2.133M19.2 49.067h2.133"
-                                style="fill:none;stroke:#444f58;stroke-width:2px" />
-                        </svg>
-                        <h3 class="font-bold text-base underline mb-3 " style="font-family: Montserrat;">CAN MAS</h3>
-                        <p class="leading-7">
-                            Carnisseria i elaboració de plats preparats
-                            <br>
-                            Adreça: Av. de les Bases de Manresa, 100
-                            <br>
-                            08243 Manresa
-                            <br>
-                            <br>
-                            <a class="hover:text-blue-800 hover:border-b hover:border-blue-800"
-                                href="tel:+ 938774950">93 877 49 50 </a>
-                        </p>
-
-                    </div>
-
-                </div>
-            </div>
-        </section> -->
-
-        <section id='contacte' style="height: auto;
-    background-image: url('./img/prat.jpg');
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    background-position: center center;
-    background-size: cover;
-    
-    ">
-            <img class="invisible xl:visible diagonal" style=" top:0;"
-                src="https://lirp.cdn-website.com/md/dmtmpl/75b84aeb-8702-4d74-b3b6-9dc85c76a9e6/dms3rep/multi/opt/white_diagonale_2-2304w.png"
-                alt="" srcset="">
-            <div class="flex flex-col justify-center justify-items-center  w-8/12 mx-auto py-20 xl:py-44 ">
-
-
-                <h2 class="text-white text-5xl font-normal text-center break-words font-['Old_Standard_TT']"
-                    style="font-family: Roboto;">Contacta amb nosaltres</h2>
-                <p class="my-5 text-lg font-light  text-center text-white" style="font-family: Roboto;">
-                    Vols saber més informació sobre els nostres productes?
-                    <br>
-                    Tens ganes de fer-nos una visita?
-                    <br>
-                    <br>
-                    Envia'ns un missatge i ens posarem amb contacte amb vosaltres.
-                    <br>
-                    També pots trucar al telèfon +34 622 32 24 92
-                </p>
-                <form id="my-form" action="https://formspree.io/f/moqbvnnk" method="POST"
-                    class="text-white my-10 flex flex-col place-content-center gap-y-4 text-left ">
-                    <label for="Name">Nom</label>
-                    <input class="px-4 h-8 text-black rounded-xl" type="text" required>
-                    <label for="mobile">Telèfon</label>
-                    <input class="px-4 h-8 text-black rounded-xl" type="tel" required>
-                    <label for="email">Email</label>
-                    <input class="px-4 h-8 text-black rounded-xl" type="email" name="email" required
-                        pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$">
-                    <label for="message">Missatge</label>
-                    <textarea name="message" class="resize-none text-black p-4 rounded-xl" id="" cols="30" rows="8"
-                        required maxlength="200"></textarea>
-                    <button
-                        class="my-5 bg-white text-black border-[#c1cc5d]  hover:text-white hover:bg-[#c1cc5d] hover:border-white border-2 rounded-xl h-10 text-xl"
-                        type="submit">Enviar</button>
-                    <p class="text-lg underline text-bold" id="my-form-status"></p>
+                    <label class="field">
+                        <span>Correu electrònic</span>
+                        <input type="email" name="email" autocomplete="email" required>
+                    </label>
+                    <label class="field">
+                        <span>Missatge</span>
+                        <textarea name="message" rows="5" required maxlength="1000"></textarea>
+                    </label>
+                    <button class="btn btn--block" type="submit">Enviar missatge</button>
+                    <p class="form__status" id="my-form-status" role="status" aria-live="polite"></p>
                 </form>
-
             </div>
-            <img class="invisible xl:visible diagonal" style=" bottom:0;"
-                src="https://lirp.cdn-website.com/md/dmtmpl/75b84aeb-8702-4d74-b3b6-9dc85c76a9e6/dms3rep/multi/opt/white_diagonale_1-2304w.png"
-                alt="" srcset="">
         </section>
-        <section id="mapa" class="py-32 ">
-            <div id="map" class="w-8/12 mx-auto" style="height:24rem;"></div>
 
-        </section>
-        <section id='footer' style="background-image: url('./img/footer.jpg');
-        background-repeat: no-repeat;
-        background-position: center center;   
-        background-size:cover; 
-        ">
-            <footer class="footer footer-center  w-full py-10  text-white">
-                <div class="flex flex-col text-center font-black">
-                    <a href="www.vedellaecologica.cat">Mas Trullàs, Calders</a>
-                    <p> +34 622 32 24 92 just@vedellaecologica.cat</p>
-                    <div class="flex flex-row gap-x-5 justify-center pt-3">
-                        <a href="tel:+34622322492">
-                            <svg class="h-6 w-6 transition duration-200 hover:scale-110"
-                                xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"
-                                viewBox="0 0 24 24">
-                                <path fill="currentColor" fill-rule="evenodd"
-                                    d="M17.415 14.382c-.298-.149-1.759-.867-2.031-.967c-.272-.099-.47-.148-.669.15c-.198.296-.767.966-.94 1.164c-.174.199-.347.223-.644.075c-.297-.15-1.255-.463-2.39-1.475c-.883-.788-1.48-1.761-1.653-2.059c-.173-.297-.019-.458.13-.606c.134-.133.297-.347.446-.52c.149-.174.198-.298.297-.497c.1-.198.05-.371-.025-.52c-.074-.149-.668-1.612-.916-2.207c-.241-.579-.486-.5-.668-.51c-.174-.008-.372-.01-.57-.01c-.198 0-.52.074-.792.372c-.273.297-1.04 1.016-1.04 2.479c0 1.462 1.064 2.875 1.213 3.074c.149.198 2.095 3.2 5.076 4.487c.71.306 1.263.489 1.694.625c.712.227 1.36.195 1.872.118c.57-.085 1.758-.719 2.006-1.413c.247-.694.247-1.289.173-1.413c-.074-.124-.272-.198-.57-.347Zm-5.422 7.403h-.004a9.87 9.87 0 0 1-5.032-1.378l-.36-.214l-3.742.982l.999-3.648l-.235-.374a9.861 9.861 0 0 1-1.511-5.26c.002-5.45 4.436-9.884 9.889-9.884c2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.892 6.993c-.002 5.45-4.436 9.885-9.884 9.885Zm8.412-18.297A11.815 11.815 0 0 0 11.992 0C5.438 0 .102 5.335.1 11.892a11.864 11.864 0 0 0 1.587 5.945L0 24l6.304-1.654a11.881 11.881 0 0 0 5.684 1.448h.005c6.554 0 11.89-5.335 11.892-11.893a11.821 11.821 0 0 0-3.48-8.413"
-                                    clip-rule="evenodd" />
-                            </svg>
-                        </a>
-                        <a href="https://www.instagram.com/vedellaecologica.cat/">
-                            <svg class="h-6 w-6 transition duration-200 hover:scale-110"
-                                xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"
-                                viewBox="0 0 24 24">
-                                <path fill="currentColor" fill-rule="evenodd"
-                                    d="M7.465 1.066C8.638 1.012 9.012 1 12 1c2.988 0 3.362.013 4.534.066c1.172.053 1.972.24 2.672.511c.733.277 1.398.71 1.948 1.27c.56.549.992 1.213 1.268 1.947c.272.7.458 1.5.512 2.67C22.988 8.639 23 9.013 23 12c0 2.988-.013 3.362-.066 4.535c-.053 1.17-.24 1.97-.512 2.67a5.396 5.396 0 0 1-1.268 1.949c-.55.56-1.215.992-1.948 1.268c-.7.272-1.5.458-2.67.512c-1.174.054-1.548.066-4.536.066c-2.988 0-3.362-.013-4.535-.066c-1.17-.053-1.97-.24-2.67-.512a5.397 5.397 0 0 1-1.949-1.268a5.392 5.392 0 0 1-1.269-1.948c-.271-.7-.457-1.5-.511-2.67C1.012 15.361 1 14.987 1 12c0-2.988.013-3.362.066-4.534c.053-1.172.24-1.972.511-2.672a5.396 5.396 0 0 1 1.27-1.948a5.392 5.392 0 0 1 1.947-1.269c.7-.271 1.5-.457 2.67-.511Zm8.98 1.98c-1.16-.053-1.508-.064-4.445-.064c-2.937 0-3.285.011-4.445.064c-1.073.049-1.655.228-2.043.379c-.513.2-.88.437-1.265.822a3.412 3.412 0 0 0-.822 1.265c-.151.388-.33.97-.379 2.043c-.053 1.16-.064 1.508-.064 4.445c0 2.937.011 3.285.064 4.445c.049 1.073.228 1.655.379 2.043c.176.477.457.91.822 1.265c.355.365.788.646 1.265.822c.388.151.97.33 2.043.379c1.16.053 1.507.064 4.445.064c2.938 0 3.285-.011 4.445-.064c1.073-.049 1.655-.228 2.043-.379c.513-.2.88-.437 1.265-.822c.365-.355.646-.788.822-1.265c.151-.388.33-.97.379-2.043c.053-1.16.064-1.508.064-4.445c0-2.937-.011-3.285-.064-4.445c-.049-1.073-.228-1.655-.379-2.043c-.2-.513-.437-.88-.822-1.265a3.413 3.413 0 0 0-1.265-.822c-.388-.151-.97-.33-2.043-.379Zm-5.85 12.345a3.669 3.669 0 0 0 4-5.986a3.67 3.67 0 1 0-4 5.986ZM8.002 8.002a5.654 5.654 0 1 1 7.996 7.996a5.654 5.654 0 0 1-7.996-7.996Zm10.906-.814a1.337 1.337 0 1 0-1.89-1.89a1.337 1.337 0 0 0 1.89 1.89Z"
-                                    clip-rule="evenodd" />
-                            </svg>
-                        </a>
-                        <a href="mailto:just@vedellaecologica.cat">
-                            <svg class="h-6 w-6 transition duration-200 hover:scale-110"
-                                xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"
-                                viewBox="0 0 36 36">
-                                <path fill="currentColor"
-                                    d="M32 6H4a2 2 0 0 0-2 2v20a2 2 0 0 0 2 2h28a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Zm-1.54 22H5.66l7-7.24l-1.44-1.39L4 26.84V9.52l12.43 12.37a2 2 0 0 0 2.82 0L32 9.21v17.5l-7.36-7.36l-1.41 1.41ZM5.31 8h25.07L17.84 20.47Z"
-                                    class="clr-i-outline clr-i-outline-path-1" />
-                                <path fill="none" d="M0 0h36v36H0z" />
-                            </svg>
-                        </a>
-                    </div>
-
-
-
-                    <p class="py-3">
-                        Copyright © 2022
-                        -
-                        <a class="font-semibold" href="mailto:jaumeserraa@gmail.com">Jaume Serra</a>
-                    </p>
-                </div>
-            </footer>
+        <!-- ===== Mapa ===== -->
+        <section class="map" aria-label="Mapa">
+            <iframe title="Mapa de la ubicació del Mas Trullàs, Calders"
+                src="https://maps.google.com/maps?q=41.795073,2.005011&z=14&output=embed" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
         </section>
     </main>
+
+    <!-- ===== Peu ===== -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <img src="./img/web/logo-trullas.jpg" alt="Logo de Vedella ecològica Mas Trullàs" width="150" height="150">
+                <p>Vedella ecològica<br><em>de Trullàs</em></p>
+            </div>
+            <ul class="footer__social">
+                <li><a href="tel:+34698627859" aria-label="Telèfon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path
+                                d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" />
+                        </svg></a></li>
+                <li><a href="https://www.instagram.com/vedellaecologica.cat/" target="_blank" rel="noopener"
+                        aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r=".6" />
+                        </svg></a></li>
+                <li><a href="mailto:just@vedellaecologica.cat" aria-label="Correu">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <path d="m3 7 9 6 9-6" />
+                        </svg></a></li>
+            </ul>
+            <p class="footer__copy">© <span id="year">2026</span> Vedella ecològica de Trullàs · Mas Trullàs, Calders
+                <br>Web: <a href="mailto:jaumeserraa@gmail.com">Jaume Serra</a>
+            </p>
+        </div>
+    </footer>
 </body>
 
 </html>
-
-
-<script>
-    var form = document.getElementById("my-form");
-
-    async function handleSubmit(event) {
-        event.preventDefault();
-        var status = document.getElementById("my-form-status");
-        var data = new FormData(event.target);
-        fetch(event.target.action, {
-            method: form.method,
-            body: data,
-            headers: {
-                'Accept': 'application/json'
-            }
-        }).then(response => {
-            if (response.ok) {
-                status.innerHTML = "Gràcies per enviar el missatge";
-                form.reset()
-            } else {
-                response.json().then(data => {
-                    if (Object.hasOwn(data, 'errors')) {
-                        status.innerHTML = data["errors"].map(error => error["message"]).join(", ")
-                    } else {
-                        status.innerHTML = "Oops! Hi ha hagut un error al enviar el missatge"
-                    }
-                })
-            }
-        }).catch(error => {
-            status.innerHTML = "Oops! Hi ha hagut un error al enviar el missatge"
-        });
-    }
-    form.addEventListener("submit", handleSubmit)
-</script>
-
-<script
-    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBy2Cway16kCa9DIbYjZuCpj-TSiYu_ZGY&callback=initMap&v=weekly"
-    defer></script>
-
-
-<style>
-    html {
-        scroll-behavior: smooth
-    }
-
-    @media screen and (min-width: 1960px) {
-        .diagonal {
-            display: none;
-        }
-    }
-</style>
